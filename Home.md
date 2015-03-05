@@ -1,6 +1,6 @@
 # FAQ
 
-### How can use it?
+### How can I use it?
 A: Download the zip-file, extract it somewhere and run the *KontalkDesktopApp.jar* (Java 8 required, you can get it from [here](https://java.com/download)). Now, export your key from the Android App, transfer it to your computer (e.g. with a USB-Connection) and select it in the popup wizard. Done!
 
 ### Can I use the Desktop version without the Android App
