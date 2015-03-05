@@ -1,5 +1,12 @@
 # FAQ
 
+### How can use it?
+A: Download the zip-file, extract it somewhere and run the *KontalkDesktopApp.jar* (Java 8 required, you can get it from [here](https://java.com/download)). Now, export your key from the Android App, transfer it to your computer (e.g. with a USB-Connection) and select it in the popup wizard. Done!
+
+### Can I use the Desktop version without the Android App
+A: Currently not, Kontalk is primarily a mobile messenger. But linking-up with other XMPP-servers is planned for the future, which means you will be able to chat from a standard XMPP/Jabber client with Kontalk user.  
+However, were working on making the key-transfer between the clients easier...
+
 ### What about security?
 A: By default all messages are send encrypted and signed (RSA 2048). This can be set on 'per receiver' basis.
 
@@ -19,7 +26,7 @@ A: Please create a new issue. An attached log file is always helpful. You find i
   - Windows: {user dir}/Kontalk/debug.log
   - Linux: {user dir}/.kontalk/debug.log
 
-**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (abiku@cs.tu-berlin.de ,PGP supported)
+**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (abiku@cs.tu-berlin.de, PGP supported)
 
 ### Where is all my data (configuration,messages,etc.) stored?
 A: In one folder:
@@ -35,6 +42,4 @@ A: It's a simple Java Ant project. First, update the git submodule:
 Now, compile and run with
 
     $ ant run
-
-
 
