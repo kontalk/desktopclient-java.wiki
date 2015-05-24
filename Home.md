@@ -41,5 +41,6 @@ A: It's a simple Java Ant project. First, update the git submodule:
 
 Now, compile and run with
 
-    $ ant run
+    $ graddlew execute
+(Windows: ```gradlew.bat execute```)
 
