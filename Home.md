@@ -22,11 +22,11 @@ A: That depends on which client is online:
 We know this behaviour can be improved...
 
 ### I found a bug, what to do?
-A: Please create a new issue. An attached log file is always helpful. You find it here:
+A: Please check the current [issues](https://github.com/kontalk/desktopclient-java/issues) and create a new issue if necessary. An attached log file is always helpful. You find it here:
   - Windows: {user dir}/Kontalk/debug.log
   - Linux: {user dir}/.kontalk/debug.log
 
-**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (abiku@cs.tu-berlin.de, PGP supported)
+**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (bikaejkb@mailbox.tu-berlin.de, PGP supported)
 
 ### Where is all my data (configuration,messages,etc.) stored?
 A: In one folder:
@@ -34,13 +34,13 @@ A: In one folder:
   - Linux: {user dir}/.kontalk
 
 ### How can I compile the code?
-A: It's a simple Java Ant project. First, update the git submodule:
+A: It's a simple Java/Gradle project. First, update the git submodule:
 
     $ git submodule init
     $ git submodule update
 
 Now, compile and run with
 
-    $ graddlew execute
+    $ graddlew run
 (Windows: ```gradlew.bat execute```)
 
