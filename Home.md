@@ -5,7 +5,7 @@ A: Download the zip-file, extract it somewhere and run the *KontalkDesktopApp.ja
 
 ### Can I use the Desktop version without the Android App
 A: Currently not, Kontalk is primarily a mobile messenger. But linking-up with other XMPP-servers is planned for the future, which means you will be able to chat from a standard XMPP/Jabber client with Kontalk user.  
-However, were working on making the key-transfer between the clients easier...
+However, we're working on making the key-transfer between the clients easier...
 
 ### What about security?
 A: By default all messages are send encrypted and signed (RSA 2048). This can be set on 'per receiver' basis.
@@ -41,6 +41,6 @@ A: It's a simple Java/Gradle project. First, update the git submodule:
 
 Now, compile and run with
 
-    $ graddlew run
+    $ gradle run
 (Windows: ```gradlew.bat execute```)
 
