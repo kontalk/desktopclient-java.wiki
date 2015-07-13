@@ -42,5 +42,5 @@ A: It's a simple Java/Gradle project. First, update the git submodule:
 Now, compile and run with
 
     $ ./gradlew run
-(Windows: ```gradlew.bat execute```)
+(Windows: ```gradlew.bat run```)
 
