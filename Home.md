@@ -1,3 +1,7 @@
+### **Welcome to the Kontalk Desktop wiki!**
+
+For general and question specific to the Android App look [here...](https://github.com/kontalk/androidclient/wiki)
+
 # FAQ
 
 ### How can I use it?
