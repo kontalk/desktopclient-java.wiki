@@ -1,7 +1,10 @@
 # FAQ
 
 ### How can I use it?
-A: Download the zip-file, extract it somewhere and run the *KontalkDesktopApp.jar* (Java 8 required, you can get it from [here](https://java.com/download)). Now, export your key from the Android App, transfer it to your computer (e.g. with a USB-Connection) and select it in the popup wizard. Done!
+A: Download the zip-file, extract it somewhere and run the *KontalkDesktopApp.jar* (Java 8 required, you can get it from [here](https://java.com/download)).    
+**OR on Windows:** Download and run the `KontalkInstaller` exe file .
+
+Now, export your key from the Android App, transfer it to your computer (e.g. with a USB-Connection) and select it in the import wizard. Done!
 
 ### Can I use the Desktop version without the Android App
 A: Currently not, Kontalk is primarily a mobile messenger. But linking-up with other XMPP-servers is planned for the future, which means you will be able to chat from a standard XMPP/Jabber client with Kontalk user.  
@@ -44,6 +47,8 @@ Now, compile and run with
     $ ./gradlew run
 (Windows: ```gradlew.bat run```)
 
+
+<!-- removed: use the zip or Windows installer instead, see above
 ### How can I install Kontalk-desktopclient?
 A: It's nearly the same like only compiling the code:
 
@@ -54,3 +59,4 @@ A: It's nearly the same like only compiling the code:
 (Windows: ```gradlew.bat installDist```)
 
 - run KontalkDesktopApp.jar under \desktopclient-java\dist\
+-->
