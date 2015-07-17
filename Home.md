@@ -43,8 +43,7 @@ A: In one folder:
 ### How can I compile the code?
 A: It's a simple Java/Gradle project. First, update the git submodule:
 
-    $ git submodule init
-    $ git submodule update
+    $ git submodule update --init
 
 Now, compile and run with
 
