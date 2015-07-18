@@ -16,7 +16,7 @@ A: Momentan nicht, Kontalk ist vor allem ein Mobilmessenger. Aber eine Verbindun
 Wie auch immer, wir arbeiten daran den Schlüsseltranfer zu vereinfachen...
 
 ### Wie steht es mit der Sicherheit?
-A: In der Standardeinstellung werde alle Nachrichten verschlüsselt und signiert (RSA 2048). Das kann auf 'pro Empfänger' Basis eingestellt werden.
+A: In der Standardeinstellung werden alle Nachrichten verschlüsselt und signiert (RSA 2048). Das kann auf 'pro Empfänger' Basis eingestellt werden.
 
 Aber beachten Sie, das der private Schlüssel unverschlüsselt auf dem Computer gespeichert wird! Andere Anwendungen könnten ihn auslesen, also achten Sie auf Malware.
 
