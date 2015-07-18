@@ -8,8 +8,7 @@ Für Fragen zum Netzwerk und zur Android App schauen Sie bitte ([[hier...|https:
 A: Laden Sie die zip-Datei herunter, entpacken Sie sie in einen Ordner Ihrer Wahl und starten Sie die *KontalkDesktopApp.jar* (Es wird Java 8 benötigt, Sie erhalten es [hier](https://java.com/download)).    
 **ODER für Windows:** Herunterladen und `KontalkInstaller` exe Datei ausführen .
 
-Now, export your key from the Android App, transfer it to your computer (e.g. with a USB-Connection) and select it in the import wizard. Done!
-Nun noch den Schlüssel aus der Android App exportieren und zum Computer übertragen (z.B. mit einer USB-Verbindung) und dann mit Hilfe des Import Wizards importieren. Erledigt!
+Nun noch [[den Schlüssel aus der Android App exportieren|https://github.com/kontalk/androidclient/wiki/[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]] und zum Computer übertragen (z.B. mit einer USB-Verbindung) und dann mit Hilfe des Import Wizards importieren. Erledigt!
 
 ### Kann ich die Desktopversion ohne die Androidapp benutzen?
 A: Momentan nicht, Kontalk ist vor allem ein Mobilmessenger. Aber eine Verbindung zu anderen XMPP Servern ist für die Zukunft geplant, was bedeutet es wird möglich sein über andere XMPP/Jabber Clients mit Konalknutzern zu chatten.
