@@ -1,5 +1,7 @@
 ### **Welcome to the Kontalk Desktop wiki!**
 
+> This page is also translated into: [[German|[de] Home]]
+
 For general and question specific to the Android App look [here...](https://github.com/kontalk/androidclient/wiki)
 
 # FAQ
