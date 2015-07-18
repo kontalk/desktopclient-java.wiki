@@ -1,6 +1,6 @@
 ### **Willkommen bei dem Kontalk Desktop Wiki!**
 
-Für Fragen zum Netzwerk und zur Android App schauen Sie bitte ([[hier...|https://github.com/kontalk/androidclient/wiki/[de] Home]])
+Für Fragen zum Netzwerk und zur Android App schauen Sie bitte [[hier...|https://github.com/kontalk/androidclient/wiki/[de] Home]]
 
 # FAQ
 
