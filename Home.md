@@ -2,7 +2,7 @@
 
 > This page is also translated into: [[German|[de] Home]]
 
-For general and question specific to the Android App look [here...](https://github.com/kontalk/androidclient/wiki)
+For general and questions specific to the Android App look [here...](https://github.com/kontalk/androidclient/wiki)
 
 # FAQ
 
@@ -28,14 +28,14 @@ A: That depends on which client is online:
  - when both (Android/Desktop) are online, both receive it
  - otherwise the first client that connects will get it
 
-We know this behaviour can be improved...
+We know this can be improved...
 
 ### I found a bug, what to do?
 A: Please check the current [issues](https://github.com/kontalk/desktopclient-java/issues) and create a new issue if necessary. An attached log file is always helpful. You find it here:
   - Windows: {user dir}/Kontalk/debug.log
   - Linux: {user dir}/.kontalk/debug.log
 
-**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (bikaejkb@mailbox.tu-berlin.de, PGP supported)
+**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (bikaejkb@mailbox.tu-berlin.de, PGP supported).
 
 ### Where is all my data (configuration,messages,etc.) stored?
 A: In one folder:
