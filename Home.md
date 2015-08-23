@@ -42,8 +42,11 @@ A: In one folder:
   - Windows: {user dir}/Kontalk
   - Linux: {user dir}/.kontalk
 
+## Development
+
 ### How can I compile the code?
-A: It's a simple Java/Gradle project. First, update the git submodule:
+A: It's a simple Java/Gradle project (Java Development Kit 8 is needed).
+First, update the git submodule:
 
     $ git submodule update --init
 
@@ -52,8 +55,8 @@ Now, compile and run with
     $ ./gradlew run
 (Windows: ```gradlew.bat run```)
 
-
 <!-- removed: use the zip or Windows installer instead, see above
+
 ### How can I install Kontalk-desktopclient?
 A: It's nearly the same like only compiling the code:
 
@@ -65,3 +68,20 @@ A: It's nearly the same like only compiling the code:
 
 - run KontalkDesktopApp.jar under \desktopclient-java\dist\
 -->
+
+### What software dependencies are needed?
+A: They are all included in the repository!
+
+* as GIT submodule:
+  *  Kontalk-common-java classes (https://github.com/kontalk/client-common-java)
+
+* as Maven dependencies:
+  * Smack (https://igniterealtime.org/projects/smack/index.jsp)
+  * WebLaF (http://weblookandfeel.com)
+  * Bouncy Castle (provider and PGP) (https://www.bouncycastle.org/java.html)
+  * Apache Commons (configuration, lang and logging) (http://commons.apache.org) 
+  * SQLite JDBC (https://bitbucket.org/xerial/sqlite-jdbc)
+  * and more...
+
+### I want to help with translation, what to do?
+A: Great! You can register on https://translate.kontalk.org to start right away.
