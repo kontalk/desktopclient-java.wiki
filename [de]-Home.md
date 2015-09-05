@@ -27,7 +27,7 @@ A: Das hängt davon ab, welcher Client online ist:
  - wenn beide (Android/Desktop) online sind, wird sie von beiden empfangen
  - andernfalls wird die Nachricht von dem Client empfangen welcher zuerst online geht
 
-Wir wissen, dass dieses Verhalten verbessert werden kann...
+Wir wissen, dass dies verbessert werden kann...
 
 ### Ich habe einen Fehler gefunden, was soll ich tun?
 A: Bitte prüfen Sie die aktuellen [issues](https://github.com/kontalk/desktopclient-java/issues) und wenn nötig, erstellen Sie ein neues. Eine angefügte Log-Datei ist immer hilfreich. Sie finden sie hier:
@@ -41,18 +41,22 @@ A: In dem Ordner:
   - Windows: {Benutzerordner}/Kontalk
   - Linux: {Benutzerordner}/.kontalk
 
+## Entwicklung
+
 ### Wie kann ich den Code kompilieren?
-A: Es ist ein einfaches Java/Gradle Project. Zuerst, updaten sie das git submodule:
+A: Es ist ein einfaches Java/Gradle Project. (Java Development Kit 8 is wird benötigt).
+Zuerst, updaten Sie das git submodule:
 
     $ git submodule update --init
 
-Nun kompilieren und starte mit
+Nun kompilieren und starten mit
 
     $ ./gradlew run
 (Windows: ```gradlew.bat run```)
 
 
 <!-- removed: use the zip or Windows installer instead, see above
+
 ### How can I install Kontalk-desktopclient?
 A: It's nearly the same like only compiling the code:
 
@@ -64,3 +68,20 @@ A: It's nearly the same like only compiling the code:
 
 - run KontalkDesktopApp.jar under \desktopclient-java\dist\
 -->
+
+### Welche Softwareabhängigkeiten werden benötigt?
+A: Sie sind alle im Repository enthalten!
+
+* als GIT submodule:
+  *  Kontalk-common-java classes (https://github.com/kontalk/client-common-java)
+
+* als Maven Abhängikkeiten:
+  * Smack (https://igniterealtime.org/projects/smack/index.jsp)
+  * WebLaF (http://weblookandfeel.com)
+  * Bouncy Castle (provider and PGP) (https://www.bouncycastle.org/java.html)
+  * Apache Commons (configuration, lang and logging) (http://commons.apache.org) 
+  * SQLite JDBC (https://bitbucket.org/xerial/sqlite-jdbc)
+  * und mehr...
+
+### Ich würde gerne bei der Übersetzung helfen, was kann ich tun?
+A: Großartig! Sie können sich auf https://translate.kontalk.org anmelden um sofort damit zu beginnen.
