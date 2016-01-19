@@ -51,9 +51,10 @@ First, update the git submodule:
     $ git submodule update --init
 
 Now, compile and run with
-
     $ ./gradlew run
 (Windows: ```gradlew.bat run```)
+
+NOTE: after importing from an IDE you probably have to manually set the projects build platform to JDK 1.8.
 
 <!-- removed: use the zip or Windows installer instead, see above
 
