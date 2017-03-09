@@ -23,38 +23,38 @@ Pero hay que tener en cuenta que la clave privada y los mensajes se guardan sin 
 
 Otro riesgo potencial es el servidor al que se está conectando, ya que el cliente recibe claves públicas de él. Hay que asegurarse de que se puede confiar en él.
 
-### Somebody sent me a message, which client will receive it?
-A: That depends on which client is online:
- - when both (Android/Desktop) are online, both receive it
- - otherwise the first client that connects will get it
+### Alguien me envió un mensaje, ¿qué cliente lo recibirá?
+A: Eso depende de qué cliente esté en línea:
+ - Cuando ambos (Android / Desktop) están en línea, lo recibirán los dos
+ - De lo contrario el primer cliente que se conecte lo recibirá
 
-We know this can be improved...
+Sabemos que esto puede ser mejorado ...
 
-### I found a bug, what to do?
-A: Please check the current [issues](https://github.com/kontalk/desktopclient-java/issues) and create a new issue if necessary. An attached log file is always helpful. You find it here:
-  - Windows: {user dir}/Kontalk/debug.log
-  - Linux: {user dir}/.kontalk/debug.log
+### He encontrado un error, ¿qué hago?
+A: Por favor comprueba los hilos [issues](https://github.com/kontalk/desktopclient-java/issues) y crear un nuevo "issue" si es necesario. Adjuntar un archivo de registro siempre es útil. Se encuentra aquí:
+  - Windows: {directorio de usuario}/Kontalk/debug.log
+  - Linux: {directorio de usuario}/.kontalk/debug.log
 
-**Note: the log file can contain private/personal information.** Remove these information or send it directly to me (bikaejkb@mailbox.tu-berlin.de, PGP supported).
+**Nota: El archivo de registro puede contener información privada/personal.** Borra esta información o envíela directamente a mí (bikaejkb@mailbox.tu-berlin.de, PGP).
 
-### Where is all my data (configuration,messages,etc.) stored?
-A: In one folder:
-  - Windows: {user dir}/Kontalk
-  - Linux: {user dir}/.kontalk
+### ¿Dónde están almacenados mis datos (configuración, mensajes, etc.)?
+A: En el directorio:
+  - Windows: {directorio de usuario}/Kontalk
+  - Linux: {directorio de usuario}/.kontalk
 
-## Development
+## Desarrollo
 
-### How can I compile the code?
-A: It's a simple Java/Gradle project (Java Development Kit 8 is needed).
-First, update the git submodule:
+### ¿Cómo puedo compilar el código?
+A: Es un simple proyecto basado en Java/Gradle (se necesita "Java Development Kit 8").
+Primero, actualizar el submódulo git:
 
     $ git submodule update --init
 
-Now, compile and run with
+Ahora, compilar y ejecutar con
     $ ./gradlew run
 (Windows: ```gradlew.bat run```)
 
-NOTE: after importing from an IDE you probably have to manually set the projects build platform to JDK 1.8.
+NOTA: Después de importar desde un IDE, probablemente se tenga que configurar manualmente la plataforma de construcción de proyectos en JDK 1.8.
 
 <!-- removed: use the zip or Windows installer instead, see above
 
