@@ -58,31 +58,31 @@ NOTA: Después de importar desde un IDE, probablemente se tenga que configurar m
 
 <!-- removed: use the zip or Windows installer instead, see above
 
-### How can I install Kontalk-desktopclient?
-A: It's nearly the same like only compiling the code:
+### ¿Cómo puedo instalar Kontalk-desktopclient?
+A: Es muy parecido a compilar el código:
 
-- clone repo or download zip
-- compile and install with
+- Clonar repo o descargar zip
+- Compilar e instalar con
 
     ```$ ./gradlew installDist```                   
 (Windows: ```gradlew.bat installDist```)
 
-- run KontalkDesktopApp.jar under \desktopclient-java\dist\
+- ejecutar KontalkDesktopApp.jar dentro de \desktopclient-java\dist\
 -->
 
-### What software dependencies are needed?
-A: They are all included in the repository!
+### ¿Qué dependencias de software se necesitan?
+A: ¡Todas ellas están incluidas en el repositorio!
 
-* as GIT submodule:
+* Como submódulo GIT:
   *  Kontalk-common-java classes (https://github.com/kontalk/client-common-java)
 
-* as Maven dependencies:
+* Como dependencias de Maven:
   * Smack (https://igniterealtime.org/projects/smack/index.jsp)
   * WebLaF (http://weblookandfeel.com)
   * Bouncy Castle (provider and PGP) (https://www.bouncycastle.org/java.html)
   * Apache Commons (configuration, lang and logging) (http://commons.apache.org) 
   * SQLite JDBC (https://bitbucket.org/xerial/sqlite-jdbc)
-  * and more...
+  * y mas...
 
-### I want to help with translation, what to do?
-A: Great! You can register on https://translate.kontalk.org to start right away.
+### Quiero ayudar con la traducción, ¿qué hago?
+A: ¡Estupendo! Hay que registrarse en https://translate.kontalk.org para empezar de inmediato.
