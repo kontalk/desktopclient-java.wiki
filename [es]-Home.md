@@ -79,10 +79,10 @@ A: ¡Todas ellas están incluidas en el repositorio!
 * Como dependencias de Maven:
   * Smack (https://igniterealtime.org/projects/smack/index.jsp)
   * WebLaF (http://weblookandfeel.com)
-  * Bouncy Castle (provider and PGP) (https://www.bouncycastle.org/java.html)
-  * Apache Commons (configuration, lang and logging) (http://commons.apache.org) 
+  * Bouncy Castle (Proveedor y PGP) (https://www.bouncycastle.org/java.html)
+  * Apache Commons (Configuración, lenguaje y registro) (http://commons.apache.org) 
   * SQLite JDBC (https://bitbucket.org/xerial/sqlite-jdbc)
   * y mas...
 
 ### Quiero ayudar con la traducción, ¿qué hago?
-A: ¡Estupendo! Hay que registrarse en https://translate.kontalk.org para empezar de inmediato.
+A: ¡Estupendo! Hay que registrarse en https://translate.kontalk.org y empezar de inmediato.
