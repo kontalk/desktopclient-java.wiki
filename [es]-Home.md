@@ -10,18 +10,18 @@ Para obtener información general y preguntas específicas sobre la apariencia d
 A: Descarga el archivo zip, se descomprime en un directorio y se ejecuta el archivo *KontalkDesktopApp.jar* (Es necesatio tener la versión 8 de java instalada, se puede obtener de aquí) [aquí](https://java.com/download).    
 **O en  Windows:** Descargar y ejecutar el archivo exe `KontalkInstaller` .
 
-Ahora, [[Exporta tu clave desde la aplicación para Android|https://github.com/kontalk/androidclient/wiki/%5Bes%5D-Exportar-clave-personal-a-otro-dispositivo]], envíala a tu pc (ejem. con un usb USB-Connection) y selecciónelo en el asistente de importación. ¡Hecho!
+Ahora, [[Exporta tu clave desde la aplicación para Android|https://github.com/kontalk/androidclient/wiki/%5Bes%5D-Exportar-clave-personal-a-otro-dispositivo]], envíala a tu pc (ejem. con una memoria usb) y selecciónalo en el asistente de importación. ¡Hecho!
 
-### Can I use the Desktop version without the Android App
-A: Currently not, Kontalk is primarily a mobile messenger. But linking-up with other XMPP-servers is planned for the future, which means you will be able to chat from a standard XMPP/Jabber client with Kontalk user.  
-However, we're working on making the key-transfer between the clients easier...
+### ¿Puedo usar la versión de escritorio sin la aplicación para Android?
+A: Actualmente no, Kontalk es principalmente un cliente de mensajería móvil. Sin embargo, la federación con otros servidores XMPP está prevista para el futuro, lo que significa que podrá chatear desde un cliente XMPP/Jabber estándar con el usuario de Kontalk.  
+De todas formas, estamos trabajando para facilitar la transferencia de claves entre los clientes ...
 
-### What about security?
-A: By default all messages are send encrypted and signed (RSA 2048). This can be set on 'per receiver' basis.
+### ¿Qué pasa con la seguridad?
+A: Por defecto, todos los mensajes se envían cifrados y firmados (RSA 2048). Esto se puede establecer en base 'al receptor'.
 
-But note that private key and messages are saved unencrypted on your computer! Other applications can read them, so be aware of malware.
+Pero hay que tener en cuenta que la clave privada y los mensajes se guardan sin cifrar en su ordenador! Otras aplicaciones pueden leerlos, así que tenga en cuenta el malware.
 
-Another potential risk is the server you are connecting to, as the client receives public keys from it. Make sure it can be trusted.
+Otro riesgo potencial es el servidor al que se está conectando, ya que el cliente recibe claves públicas de él. Hay que asegurarse de que se puede confiar en él.
 
 ### Somebody sent me a message, which client will receive it?
 A: That depends on which client is online:
