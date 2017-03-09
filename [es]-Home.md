@@ -7,10 +7,10 @@ Para obtener información general y preguntas específicas sobre la apariencia d
 # FAQ
 
 ### ¿Como puedo usarlo?
-A: Descarga el archivo zip, se descomprime en un directorio y se ejecura el archivo *KontalkDesktopApp.jar* (Es necesatio tener la versión de java instalada, se puede obtener de aquí) [aquí](https://java.com/download)).    
+A: Descarga el archivo zip, se descomprime en un directorio y se ejecuta el archivo *KontalkDesktopApp.jar* (Es necesatio tener la versión 8 de java instalada, se puede obtener de aquí) [aquí](https://java.com/download)).    
 **O en  Windows:** Descargar y ejecutar el archivo exe `KontalkInstaller` .
 
-Ahora, [[Exporta tu clave desde la aplicación para Android|https://github.com/kontalk/androidclient/wiki/Export-personal-key-to-another-device]], envíala a tu pc (ejem. con un usb USB-Connection) y selecciónelo en el asistente de importación. ¡Hecho!
+Ahora, [[Exporta tu clave desde la aplicación para Android|https://github.com/kontalk/androidclient/wiki/%5Bes%5D-Exportar-clave-personal-a-otro-dispositivo]], envíala a tu pc (ejem. con un usb USB-Connection) y selecciónelo en el asistente de importación. ¡Hecho!
 
 ### Can I use the Desktop version without the Android App
 A: Currently not, Kontalk is primarily a mobile messenger. But linking-up with other XMPP-servers is planned for the future, which means you will be able to chat from a standard XMPP/Jabber client with Kontalk user.  
