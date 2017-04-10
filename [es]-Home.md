@@ -1,7 +1,5 @@
 ### **Bienvenido a la wiki de Kontalk Desktop!**
 
-> Esta página tambien está traducida al: [[German|[de] Home]], [[Spanish|[es] Home]]
-
 Para obtener información general y preguntas específicas sobre la apariencia de la aplicación para Android [aquí...](https://github.com/kontalk/androidclient/wiki)
 
 ## Desarrollo
