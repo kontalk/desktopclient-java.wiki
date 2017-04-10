@@ -4,3 +4,4 @@
 
 
 * **[Android client](https://github.com/kontalk/androidclient/wiki)**
+* **[[FAQ]]**
