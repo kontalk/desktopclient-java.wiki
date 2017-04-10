@@ -1,4 +1,4 @@
-**[[Home]] ([[de|[de] Home]]) ([[es|[es] Home]])**
+**[[Home]] ([[de|[de] Home]], [[es|[es] Home]])**
 
 ## Help ##
 
