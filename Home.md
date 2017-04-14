@@ -49,3 +49,4 @@ A: They are all included in the repository!
 ### I want to help with translation, what to do?
 A: Great! You can register on https://translate.kontalk.org to start right away.
 If you don't like to register you can make suggestions without having a account there.
+This suggestions will checked soon by registered users and maybe you will see your translation in the next Kontalk Version :-)
