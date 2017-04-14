@@ -1,3 +1,10 @@
+* [Wie kann ich den Desktop-Client benutzen?](#wie-kann-ich-den-desktop-client-benutzen)
+* [Kann ich die Desktop-Version ohne die Android App benutzen?](#kann-ich-die-desktop-version-ohne-die-android-app-benutzen)
+* [Wie steht es mit der Sicherheit?](#wie-steht-es-mit-der-sicherheit)
+* [Jemand sendet mir eine Nachricht, welcher Client wird sie empfangen?](#jemand-sendet-mir-eine-nachricht-welcher-client-wird-sie-empfangen)
+* [Ich habe einen Fehler gefunden, was soll ich tun?](#ich-habe-einen-fehler-gefunden-was-soll-ich-tun)
+* [Wo werden all meine Daten (Einstellungen, Nachrichten, etc.) gespeichert?](#wo-werden-all-meine-daten-einstellungen-nachrichten-etc-gespeichert)
+
 ## Wie kann ich den Desktop-Client benutzen?
 Laden Sie die zip-Datei herunter, entpacken Sie sie in einen Ordner Ihrer Wahl und starten Sie die *KontalkDesktopApp.jar* (Es wird Java 8 benötigt, Sie erhalten es [hier](https://java.com/download)).    
 **ODER für Windows:** Herunterladen und `KontalkInstaller` exe-Datei ausführen.
