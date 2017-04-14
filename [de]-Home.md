@@ -45,5 +45,5 @@ A: Sie sind alle im Repository enthalten!
   * und mehr...
 
 ### Ich würde gerne bei der Übersetzung helfen, was kann ich tun?
-A: Großartig! Sie können sich auf [weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) anmelden um sofort damit zu beginnen.
+A: Großartig! Sie können sich auf [Weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) anmelden um sofort damit zu beginnen.
 Wenn Sie sich auf dieser Seite nicht registrieren wollen, können Sie dort auch ohne Account Vorschläge machen. Diese werden dann zeitnah von registrierten Nutzern geprüft und vielleicht sehen Sie ihre Übersetzung schon in der nächsten Kontalkversion. :-)
