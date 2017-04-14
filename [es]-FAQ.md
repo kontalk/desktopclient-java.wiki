@@ -1,3 +1,10 @@
+* [¿Como puedo usarlo?](#como-puedo-usarlo)
+* [¿Puedo usar la versión de escritorio sin la aplicación para Android?](#puedo-usar-la-versi%C3%B3n-de-escritorio-sin-la-aplicaci%C3%B3n-para-android)
+* [¿Qué pasa con la seguridad?](#qu%C3%A9-pasa-con-la-seguridad)
+* [Alguien me envió un mensaje, ¿qué cliente lo recibirá?](#alguien-me-envi%C3%B3-un-mensaje-qu%C3%A9-cliente-lo-recibir%C3%A1)
+* [He encontrado un error, ¿qué hago?](#he-encontrado-un-error-qu%C3%A9-hago)
+* [¿Dónde están almacenados mis datos (configuración, mensajes, etc.)?](#d%C3%B3nde-est%C3%A1n-almacenados-mis-datos-configuraci%C3%B3n-mensajes-etc)
+
 ## ¿Como puedo usarlo?
 Descarga el archivo zip, se descomprime en un directorio y se ejecuta el archivo *KontalkDesktopApp.jar* (Es necesatio tener la versión 8 de java instalada, se puede obtener de aquí) [aquí](https://java.com/download).    
 **O en  Windows:** Descargar y ejecutar el archivo exe `KontalkInstaller` .
