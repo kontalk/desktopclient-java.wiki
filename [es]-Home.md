@@ -45,4 +45,4 @@ A: ¡Todas ellas están incluidas en el repositorio!
   * y mas...
 
 ### Quiero ayudar con la traducción, ¿qué hago?
-A: ¡Estupendo! Hay que registrarse en https://translate.kontalk.org y empezar de inmediato.
+A: ¡Estupendo! Hay que registrarse en ht[weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) y empezar de inmediato.
