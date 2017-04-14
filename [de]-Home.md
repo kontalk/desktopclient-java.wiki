@@ -46,4 +46,4 @@ A: Sie sind alle im Repository enthalten!
 
 ### Ich würde gerne bei der Übersetzung helfen, was kann ich tun?
 A: Großartig! Sie können sich auf https://translate.kontalk.org anmelden um sofort damit zu beginnen.
-Wenn Sie sich auf dieser Seite nicht registrieren wollen, können Sie dort auch ohne Account Vorschläge machen. Diese werden dann zeitnah geprüft und ggf. freigegeben.
+Wenn Sie sich auf dieser Seite nicht registrieren wollen, können Sie dort auch ohne Account Vorschläge machen. Diese werden dann zeitnah von registrierten Nutzern geprüft und vielleicht sehen Sie ihre Übersetzung schon in der nächsten Kontalkversion. :-)
