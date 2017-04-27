@@ -1,5 +1,6 @@
 * [Wie kann ich den Desktop-Client benutzen?](#wie-kann-ich-den-desktop-client-benutzen)
 * [Kann ich die Desktop-Version ohne die Android App benutzen?](#kann-ich-die-desktop-version-ohne-die-android-app-benutzen)
+* [Kann ich mit normalen XMPP/Jabber Kontakten chatten?](#kann-ich-mit-normalen-xmppjabber-kontakten-chatten)
 * [Wie steht es mit der Sicherheit?](#wie-steht-es-mit-der-sicherheit)
 * [Jemand sendet mir eine Nachricht, welcher Client wird sie empfangen?](#jemand-sendet-mir-eine-nachricht-welcher-client-wird-sie-empfangen)
 * [Ich habe einen Fehler gefunden, was soll ich tun?](#ich-habe-einen-fehler-gefunden-was-soll-ich-tun)
@@ -15,6 +16,9 @@ Nun noch [[den Schlüssel aus der Android App exportieren|https://github.com/kon
 Momentan nicht, Kontalk ist vor allem ein Mobil-Messenger. Aber eine Verbindung zu anderen XMPP Servern ist für die Zukunft geplant. Das bedeutet, es wird möglich sein über andere XMPP/Jabber Clients mit Kontalk-Nutzern zu chatten.
 
 Außerdem arbeiten wir daran den Schlüsseltransfer zu vereinfachen...
+
+## Kann ich mit normalen XMPP/Jabber Kontakten chatten?
+Ja. Sie können jeden XMPP Kontakt im Desktopclient hinzufügen indem Sie einfach die JID als neuen Kontakt hinzufügen. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch im Desktopclient verfügbar sein.
 
 ## Wie steht es mit der Sicherheit?
 In der Standardeinstellung werden alle Nachrichten verschlüsselt und signiert (RSA 2048). Das kann für jeden Empfänger einzeln eingestellt werden.
