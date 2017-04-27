@@ -1,5 +1,9 @@
+* [Wie kann ich den Code kompilieren?](#wie-kann-ich-den-code-kompilieren)
+* [Welche Softwareabhängigkeiten werden benötigt?](#welche-softwareabh%C3%A4ngigkeiten-werden-ben%C3%B6tigt)
+* [Ich würde gerne bei der Übersetzung helfen, was kann ich tun?](#ich-w%C3%BCrde-gerne-bei-der-%C3%9Cbersetzung-helfen-was-kann-ich-tun)
+
 ## Wie kann ich den Code kompilieren?
-A: Es ist ein einfaches Java/Gradle Project. (Java Development Kit 8 is wird benötigt).
+Es ist ein einfaches Java/Gradle Project. (Java Development Kit 8 is wird benötigt).
 Zuerst, updaten Sie das git submodule:
 
     $ git submodule update --init
@@ -10,22 +14,9 @@ Nun kompilieren und starten mit
 (Windows: ```gradlew.bat run```)
 
 
-<!-- removed: use the zip or Windows installer instead, see above
-
-## How can I install Kontalk-desktopclient?
-A: It's nearly the same like only compiling the code:
-
-- clone repo or download zip
-- compile and install with
-
-    ```$ ./gradlew installDist```                   
-(Windows: ```gradlew.bat installDist```)
-
-- run KontalkDesktopApp.jar under \desktopclient-java\dist\
--->
 
 ## Welche Softwareabhängigkeiten werden benötigt?
-A: Sie sind alle im Repository enthalten!
+Sie sind alle im Repository enthalten!
 
 * als GIT submodule:
   *  Kontalk-common-java classes (https://github.com/kontalk/client-common-java)
@@ -39,5 +30,5 @@ A: Sie sind alle im Repository enthalten!
   * und mehr...
 
 ## Ich würde gerne bei der Übersetzung helfen, was kann ich tun?
-A: Großartig! Sie können sich auf [Weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) anmelden um sofort damit zu beginnen.
+Großartig! Sie können sich auf [Weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) anmelden um sofort damit zu beginnen.
 Wenn Sie sich auf dieser Seite nicht registrieren wollen, können Sie dort auch ohne Account Vorschläge machen. Diese werden dann zeitnah von registrierten Nutzern geprüft und vielleicht sehen Sie ihre Übersetzung schon in der nächsten Kontalkversion. :-)
