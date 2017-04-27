@@ -18,7 +18,7 @@ Momentan nicht, Kontalk ist vor allem ein Mobil-Messenger. Aber eine Verbindung 
 Außerdem arbeiten wir daran den Schlüsseltransfer zu vereinfachen...
 
 ## Kann ich mit normalen XMPP/Jabber Kontakten chatten?
-Ja. Sie können jeden XMPP Kontakt im Desktopclient hinzufügen indem Sie einfach die JID als neuen Kontakt hinzufügen. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch in der Androidapp verfügbar sein.
+Ja. Sie können jeden XMPP Kontakt im Desktopclient hinzufügen indem Sie einfach einen neuen Kontakt anlegen und die JID im entsprechenden Feld angeben. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch in der Androidapp verfügbar sein.
 
 ## Wie steht es mit der Sicherheit?
 In der Standardeinstellung werden alle Nachrichten verschlüsselt und signiert (RSA 2048). Das kann für jeden Empfänger einzeln eingestellt werden.
