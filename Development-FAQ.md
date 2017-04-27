@@ -1,5 +1,9 @@
+* [How can I compile the code?](#how-can-i-compile-the-code)
+* [What software dependencies are needed?](#what-software-dependencies-are-needed)
+* [I want to help with translation, what to do?](#i-want-to-help-with-translation-what-to-do)
+
 ## How can I compile the code?
-A: It's a simple Java/Gradle project (Java Development Kit 8 is needed).
+It's a simple Java/Gradle project (Java Development Kit 8 is needed).
 First, update the git submodule:
 
     $ git submodule update --init
@@ -13,7 +17,7 @@ NOTE: after importing from an IDE you probably have to manually set the projects
 <!-- removed: use the zip or Windows installer instead, see above
 
 ## How can I install Kontalk-desktopclient?
-A: It's nearly the same like only compiling the code:
+It's nearly the same like only compiling the code:
 
 - clone repo or download zip
 - compile and install with
@@ -25,7 +29,7 @@ A: It's nearly the same like only compiling the code:
 -->
 
 ## What software dependencies are needed?
-A: They are all included in the repository!
+They are all included in the repository!
 
 * as GIT submodule:
   *  Kontalk-common-java classes (https://github.com/kontalk/client-common-java)
@@ -39,6 +43,6 @@ A: They are all included in the repository!
   * and more...
 
 ## I want to help with translation, what to do?
-A: Great! You can register on [weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) to start right away.
+Great! You can register on [weblate](https://translate.kontalk.org/projects/kontalk-desktopclient/app/) to start right away.
 If you don't like to register you can make suggestions without having a account there.
 This suggestions will checked soon by registered users and maybe you will see your translation in the next Kontalk Version :-)
