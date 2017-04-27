@@ -1,3 +1,6 @@
+* [¿Cómo puedo compilar el código?](#c%C3%B3mo-puedo-compilar-el-c%C3%B3digo)
+* [¿Qué dependencias de software se necesitan?](#qu%C3%A9-dependencias-de-software-se-necesitan)
+* [Quiero ayudar con la traducción, ¿qué hago?](#quiero-ayudar-con-la-traducci%C3%B3n-qu%C3%A9-hago)
 
 ## ¿Cómo puedo compilar el código?
 A: Es un simple proyecto basado en Java/Gradle (se necesita "Java Development Kit 8").
